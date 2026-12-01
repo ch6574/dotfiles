@@ -33,3 +33,10 @@
 [user]
     name = Christopher Hill
     email = ch6574@gmail.com
+[sendemail]
+	smtpServer = smtp.gmail.com
+	smtpServerPort = 587
+	smtpEncryption = tls
+	smtpUser = ch6574@gmail.com
+[credential]
+	helper = osxkeychain
